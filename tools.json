@@ -1,0 +1,211 @@
+[
+    {
+        "id": 9,
+        "name": "fzf",
+        "description": ":cherry_blossom: A command-line fuzzy finder",
+        "github": "https:\/\/github.com\/junegunn\/fzf",
+        "tags": [
+            "search",
+            "cli"
+        ],
+        "stars": 75071
+    },
+    {
+        "id": 5,
+        "name": "ripgrep",
+        "description": "ripgrep recursively searches directories for a regex pattern while respecting your gitignore",
+        "github": "https:\/\/github.com\/BurntSushi\/ripgrep",
+        "tags": [
+            "search",
+            "cli"
+        ],
+        "stars": 57311
+    },
+    {
+        "id": 3,
+        "name": "bat",
+        "description": "A cat(1) clone with wings.",
+        "github": "https:\/\/github.com\/sharkdp\/bat",
+        "tags": [
+            "utility",
+            "cli"
+        ],
+        "stars": 55816
+    },
+    {
+        "id": 4,
+        "name": "fd",
+        "description": "A simple, fast and user-friendly alternative to 'find'",
+        "github": "https:\/\/github.com\/sharkdp\/fd",
+        "tags": [
+            "search",
+            "cli"
+        ],
+        "stars": 40483
+    },
+    {
+        "id": 17,
+        "name": "cheat.sh",
+        "description": "the only cheat sheet you need",
+        "github": "https:\/\/github.com\/chubin\/cheat.sh",
+        "tags": [
+            "cheat",
+            "cli"
+        ],
+        "stars": 40460
+    },
+    {
+        "id": 8,
+        "name": "tmux",
+        "description": "tmux source code",
+        "github": "https:\/\/github.com\/tmux\/tmux",
+        "tags": [
+            "terminal",
+            "productivity"
+        ],
+        "stars": 39640
+    },
+    {
+        "id": 7,
+        "name": "jq",
+        "description": "Command-line JSON processor",
+        "github": "https:\/\/github.com\/jqlang\/jq",
+        "tags": [
+            "json",
+            "cli"
+        ],
+        "stars": 32989
+    },
+    {
+        "id": 10,
+        "name": "zoxide",
+        "description": "A smarter cd command. Supports all major shells.",
+        "github": "https:\/\/github.com\/ajeetdsouza\/zoxide",
+        "tags": [
+            "navigation",
+            "cli"
+        ],
+        "stars": 31056
+    },
+    {
+        "id": 11,
+        "name": "hyperfine",
+        "description": "A command-line benchmarking tool",
+        "github": "https:\/\/github.com\/sharkdp\/hyperfine",
+        "tags": [
+            "benchmark",
+            "cli"
+        ],
+        "stars": 26698
+    },
+    {
+        "id": 6,
+        "name": "exa",
+        "description": "A modern replacement for ‘ls’.",
+        "github": "https:\/\/github.com\/ogham\/exa",
+        "tags": [
+            "utility",
+            "cli"
+        ],
+        "stars": 24222
+    },
+    {
+        "id": 2,
+        "name": "neofetch",
+        "description": "🖼️  A command-line system information tool written in bash 3.2+",
+        "github": "https:\/\/github.com\/dylanaraps\/neofetch",
+        "tags": [
+            "system",
+            "fun"
+        ],
+        "stars": 23353
+    },
+    {
+        "id": 12,
+        "name": "duf",
+        "description": "Disk Usage\/Free Utility - a better 'df' alternative",
+        "github": "https:\/\/github.com\/muesli\/duf",
+        "tags": [
+            "disk",
+            "cli"
+        ],
+        "stars": 14400
+    },
+    {
+        "id": 14,
+        "name": "tokei",
+        "description": "Count your code, quickly.",
+        "github": "https:\/\/github.com\/XAMPPRocky\/tokei",
+        "tags": [
+            "code",
+            "cli"
+        ],
+        "stars": 13431
+    },
+    {
+        "id": 15,
+        "name": "broot",
+        "description": "A new way to see and navigate directory trees : https:\/\/dystroy.org\/broot",
+        "github": "https:\/\/github.com\/Canop\/broot",
+        "tags": [
+            "navigation",
+            "cli"
+        ],
+        "stars": 12093
+    },
+    {
+        "id": 13,
+        "name": "dust",
+        "description": "A more intuitive version of du in rust",
+        "github": "https:\/\/github.com\/bootandy\/dust",
+        "tags": [
+            "disk",
+            "cli"
+        ],
+        "stars": 10825
+    },
+    {
+        "id": 1,
+        "name": "htop",
+        "description": "htop - an interactive process viewer",
+        "github": "https:\/\/github.com\/htop-dev\/htop",
+        "tags": [
+            "system",
+            "monitoring"
+        ],
+        "stars": 7577
+    },
+    {
+        "id": 16,
+        "name": "miniserve",
+        "description": "🌟 For when you really just want to serve some files over HTTP right now!",
+        "github": "https:\/\/github.com\/svenstaro\/miniserve",
+        "tags": [
+            "server",
+            "cli"
+        ],
+        "stars": 7167
+    },
+    {
+        "id": 18,
+        "name": "viddy",
+        "description": "👀 A modern watch command. Time machine and pager etc.",
+        "github": "https:\/\/github.com\/sachaos\/viddy",
+        "tags": [
+            "monitoring",
+            "cli"
+        ],
+        "stars": 5187
+    },
+    {
+        "id": 19,
+        "name": "kmon",
+        "description": "Linux Kernel Manager and Activity Monitor 🐧💻",
+        "github": "https:\/\/github.com\/orhun\/kmon",
+        "tags": [
+            "kernel",
+            "cli"
+        ],
+        "stars": 2807
+    }
+]

@@ -1,0 +1,12 @@
+[
+    {
+        "name": "admin",
+        "email": "admin@linuxhub.com",
+        "password": "$2y$10$gnCBpLxSmejvOLuS.6lgpelXJ96LbfCPZpoFqTZ\/Ftui.beHdsi\/e"
+    },
+    {
+        "name": "\u0627\u062f\u0645\u06cc\u0646",
+        "email": "admin@linuxhub.com",
+        "password": "$2y$10$PvSc4WMGXp1N\/zJR2oKvOO7VaxHzdMJL64LD1s9Ydl5krVC7Gwuba"
+    }
+]
